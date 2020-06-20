@@ -1,4 +1,5 @@
-# Nombre del proyecto= CO2BON
+# Nombre del Proyecto
+ CO2BON
 
 
 
@@ -75,5 +76,6 @@ Desarrollar una página web, en la cual se puedan vender bonos de carbono, máqu
 - compensar las emisiones de agentes contaminantes que provocan, además de lograr otra forma de ingreso monetario.
 
 ## Diagrama espina de pescado
+![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/Captura1-%20espina%20de%20pescado.PNG)
 
 
