@@ -5,43 +5,7 @@ el aumento de agente patógenos que son emitidos a la atmósfera a aumentado con
 ## Diagrama espina de pescado
 ![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/Captura1-%20espina%20de%20pescado.PNG)
 ## Identificación de los interesados 
-### Usuario 1
-Nombre: Los campesinos 
-
-Función: Usuario
-
-Relevancia: Alta
-
-Rol en el sistema: Principal vendedor
-
-Contacto: Correo o número de teléfono 
-
-Responsabilidad: Hacer un correcto uso del sistema, mantenerse dentro de los parámetros legales 
-
-Conocimientos: Tener conocimiento en usos de plataformas web y métodos de venta dentro de la misma
-
-Disponibilidad: Depende del usuario
-
-Objetivos: Es uno de los usuarios finales, por lo tanto, necesita hacer uso del sistema lo más pronto posible, debe ser fácil de operar, seguro y que cumpla con las expectativas propuestas
-
-### Usuario 2
-Nombre: Las empresas-entidades
-
-Función: Usuario
-
-Relevancia: Alta
-
-Rol en el sistema: Comprador 
-
-Contacto: Correo o número de teléfono
-
-Responsabilidad: Hacer un correcto uso del sistema, mantenerse dentro de los parámetros legales
-
-Conocimientos: Tener conocimiento en usos de plataformas web y métodos de venta y compra dentro de la misma
-
-Disponibilidad: Depende del usuario
-
-Objetivos: Es uno de los usuarios finales, por lo tanto, necesita hacer uso del sistema lo más pronto posible, debe ser fácil de operar, seguro y que cumpla con las expectativas propuestas
+![](https://github.com/Dragonfly987/equipo1_SO_PPI2020/blob/master/Captura1.PNG)
 
 ## Visión del producto
 Es un servicio para empresas, personas o entidades que tienen o desean comprar-vender bonos de carbono, el cual se llama CO2BON y es una plataforma web, que permitirá hacer compras y ventas de manera sencilla y accesible
