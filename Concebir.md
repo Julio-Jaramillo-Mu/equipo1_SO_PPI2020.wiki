@@ -9,7 +9,7 @@ el aumento de agente patógenos que son emitidos a la atmósfera ha aumentado co
 
 ## Visión del producto
 Es un servicio para empresas, personas o entidades que tienen o desean comprar-vender bonos de carbono, el cual se llama CO2BON y es una plataforma web, que permitirá hacer compras y ventas de manera sencilla y accesible
-A diferencia de tener que esperar o tener que ir hasta un lugar para poder obtener un bono de carbono, nuestro servicio permitirá hacer la compra o venta de forma fácil y rápida de una manera segura sin necesidad de muchos requisitos desde cualquier dispositivo con acceso a Internet.
+A diferencia de tener que esperar o tener que ir hasta un lugar para poder obtener un bono de carbono, nuestro servicio permitirá hacer la compra o venta de forma fácil y rápida desde cualquier dispositivo con acceso a Internet.
 
 ![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/Captura2.PNG)
 
