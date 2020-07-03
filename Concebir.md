@@ -1,6 +1,9 @@
 
 ## Declaración de la situación
 el aumento de agente patógenos que son emitidos a la atmósfera a aumentado considerablemente en los últimos años, esto provocado por el aumento de la población y por consiguiente el de fábricas, tecnologías no limpias, teniendo como resultado efectos de invernadero los cuales provocan la reducción de zonas verdes, la contaminación de las aguas y la desaparición de muchas especies
+
+## Diagrama espina de pescado
+![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/Captura1-%20espina%20de%20pescado.PNG)
 ## Identificación de los interesados 
 ### Usuario 1
 Nombre: Los campesinos 
@@ -77,15 +80,3 @@ Desarrollar una página web, en la cual se puedan vender bonos de carbono, máqu
 ![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/Validacion%20de%20usuario1.jpg)
 
 
-<table>
-  <tr>
-    <td>Celda 1</td>
-    <td>Celda 2</td>
-    <td>Celda 3</td>
-  </tr>
-  <tr>
-    <td>Celda 4</td>
-    <td>Celda 5</td>
-    <td>Celda 6</td>
-  </tr>
-</table>
