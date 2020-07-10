@@ -1,9 +1,8 @@
-
+## Diagrama espina de pescado
+![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/Captura1-%20espina%20de%20pescado.PNG) 
 ## Declaración de la situación
 el aumento de agente patógenos que son emitidos a la atmósfera ha aumentado considerablemente en los últimos años, esto provocado por el aumento de la población y por consiguiente el de fábricas, tecnologías no limpias, teniendo como resultado efectos de invernadero los cuales provocan la reducción de zonas verdes, la contaminación de las aguas y la desaparición de muchas especies
 
-## Diagrama espina de pescado
-![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/Captura1-%20espina%20de%20pescado.PNG)
 ## Identificación de los interesados 
 ![](https://github.com/Dragonfly987/equipo1_SO_PPI2020/blob/master/Captura1.PNG)
 
