@@ -1,7 +1,7 @@
 # Historias de Usuario y criterios de aceptación
 # Mapa de historias de usuario 
 # Prototipo de baja o mediana fidelidad 
-[Marvel, prototipo ](https://marvelapp.com/prototype/4ijcbdc)
+## [Marvel, prototipo ](https://marvelapp.com/prototype/4ijcbdc)
 # Validación con 5 usuarios 
 # cuadro de objetos, metodología OOUX
 # Flujo de tareas por funcionalidades 
