@@ -5,6 +5,7 @@
 # Prototipo de baja o mediana fidelidad 
 ## [Marvel, prototipo ](https://marvelapp.com/prototype/4ijcbdc)
 # Validación con 5 usuarios 
+![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/Captura1.PNG)
 # cuadro de objetos, metodología OOUX
 ![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/trabajo%20de%20OOUX.PNG)
 # Flujo de tareas por funcionalidades 
