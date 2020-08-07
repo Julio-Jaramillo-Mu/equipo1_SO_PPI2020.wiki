@@ -21,5 +21,3 @@
 
 
 
-# Mapa de historia de usuario
-![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_MEDIAT2020/master/History%20map.jpg)
