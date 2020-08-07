@@ -1,5 +1,6 @@
 # Historias de Usuario y criterios de aceptación
 ![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/Historia%20de%20usuario%20y%20criterios%20de%20aceptaci%C3%B3n%201.0.jpg)
+![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/historias%20de%20usuario%202.PNG)
 # Mapa de historias de usuario 
 ![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/History%20map2.jpg)
 # Prototipo de baja o mediana fidelidad 
