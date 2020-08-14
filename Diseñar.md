@@ -11,6 +11,7 @@
 ![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/trabajo%20de%20OOUX.PNG)
 # Flujo de tareas por funcionalidades 
 ![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/diagrama%20de%20contexto.PNG)
+![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/Diagrama%20de%20contexto%202.PNG)
 # Implementar prototipo de alta fidelidad 
 
 
