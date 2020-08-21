@@ -13,7 +13,7 @@
 ![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/diagrama%20de%20contexto.PNG)
 ![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/Diagrama%20de%20contexto%202.PNG)
 ![](https://github.com/Dragonfly987/equipo1_SO_PPI2020/blob/master/Diagrama%20de%20contexto%202.0.1.png?raw=true)
-![](https://github.com/Dragonfly987/equipo1_SO_MEDIAT2020/blob/master/Diagrama%20de%20contexto%202.0.png)
+
 
 # Implementar prototipo de alta fidelidad 
 
