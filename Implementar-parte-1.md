@@ -6,6 +6,11 @@
 
 
 ## Documento con la definición de los servicios Backend
+![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/1.PNG)
+![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/2.PNG)
+![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/3.PNG)
+![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/4.PNG)
+![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/5.PNG)
 
 
 ## Modelo Lógico de datos
