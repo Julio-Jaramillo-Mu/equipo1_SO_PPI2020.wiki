@@ -14,4 +14,4 @@
 
 
 ## Modelo Lógico de datos
-
+![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/Base%20de%20datos%202%20CO2BON.png)
