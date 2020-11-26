@@ -12,4 +12,4 @@
 
 
 ## Modelo Lógico de datos
-![](https://raw.githubusercontent.com/Dragonfly987/equipo1_SO_PPI2020/master/Base%20de%20datos%202%20CO2BON-Page-1.png)
+![](https://raw.githubusercontent.com/Dragonfly987/react/master/diagrama%20de%20relación%20CO2BON%20(1).png)
